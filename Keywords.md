@@ -89,5 +89,7 @@ Reads the text content or value to a variable.
 
 ### Usage
 * `read '.username' 'USERNAME'`
+
 then you can use this as a variable in the keyword file:
+
 * `log $$USERNAME$$`
